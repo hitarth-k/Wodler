@@ -85,5 +85,14 @@ class ViewController: UIViewController {
         }
     }
     
+    @IBAction func newGame(_ sender: UIButton) {
+        counter = 0
+        for i in 0 ... 30{
+            (view.viewWithTag(i) as? UILabel)?.text = ""
+            (view.viewWithTag(i) as? UILabel)?.backgroundColor = UIColor.white
+        }
+        counter=0
+        let word = ([["G","R","A","P","E"],["C","I","T","T","Y"],["G","R","A","D","E"],["S","R","F","F","E"],["H","A","P","P","Y"]]).randomElement()!
+    }
 }
 
