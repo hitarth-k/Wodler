@@ -8,14 +8,13 @@
 import UIKit
 
 class ViewController: UIViewController {
-
+    let word = ([["G","R","A","P","E"],["C","I","T","T","Y"],["G","R","A","D","E"],["S","R","F","F","E"],["H","A","P","P","Y"]]).randomElement()!
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
     }
     var counter = 0
-    let word=["H","A","P","P","Y"]
-
     @IBAction func keypress(_ sender: UIButton) {
         print(sender.titleLabel?.text ?? "")
         counter = counter+1
