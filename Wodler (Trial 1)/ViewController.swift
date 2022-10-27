@@ -8,11 +8,12 @@
 import UIKit
 
 class ViewController: UIViewController {
-    let word = ([["G","R","A","P","E"],["C","I","T","T","Y"],["G","R","A","D","E"],["S","R","F","F","E"],["H","A","P","P","Y"]]).randomElement()!
+    var word = [String]()
     
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
+        word=([["G","R","A","P","E"],["C","I","T","T","Y"],["G","R","A","D","E"],["S","R","F","F","E"],["H","A","P","P","Y"]]).randomElement()!
     }
     var counter = 0
     @IBAction func keypress(_ sender: UIButton) {
@@ -92,7 +93,6 @@ class ViewController: UIViewController {
             (view.viewWithTag(i) as? UILabel)?.backgroundColor = UIColor.white
         }
         counter=0
-        let word = ([["G","R","A","P","E"],["C","I","T","T","Y"],["G","R","A","D","E"],["S","R","F","F","E"],["H","A","P","P","Y"]]).randomElement()!
+        word = ([["G","R","A","P","E"],["C","I","T","T","Y"],["G","R","A","D","E"],["S","R","F","F","E"],["H","A","P","P","Y"]]).randomElement()!
     }
 }
-
